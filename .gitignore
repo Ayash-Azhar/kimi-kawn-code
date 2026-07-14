@@ -1,0 +1,21 @@
+# User-specific Kimi config and credentials
+.kimi/config.toml
+.kimi/credentials/
+.kimi/mcp.json
+.kimi/mcp-oauth/
+.kimi/sessions/
+.kimi/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
